@@ -1,6 +1,7 @@
 ---
 title: "NEET PG Round 3 result postponed, choice filling extended to 7 December"
-date: 2026-12-05T08:05:00+0530
+date: 2026-12-03T07:04:10+0530
+lastmod: 2026-12-05T08:05:00+0530
 description: "MCC has postponed the NEET PG 2026 Round 3 result and extended choice filling to 11 am on 7 December. The revised result date will be announced on mcc.nic.in."
 author: "Editorial Desk"
 categories: ["admissions"]
