@@ -1,6 +1,7 @@
 ---
 title: "Dec 28 last date: CLAT 2027 counselling registration open, first allotment Jan 7"
 date: 2026-12-19T07:09:38+0530
+lastmod: 2026-12-22T07:04:15+0530
 description: "CLAT 2027 counselling registration opened on December 18, 2026 and closes at 10 pm on December 28. Check the Rs 30,000 and Rs 20,000 fee, NLU preference steps and all five allotment dates."
 author: "Editorial Desk"
 categories: ["admissions"]
@@ -16,6 +17,8 @@ faq:
   - q: "Where do candidates fill their NLU preferences?"
     a: "Candidates log in to their CLAT 2027 account on the Consortium of NLUs website and submit preferences for participating NLUs in their order of choice."
 ---
+
+**Update, December 22, 2026:** CLAT 2027 counselling is now on hold. The Consortium of NLUs told the Delhi High Court on December 21 that it will not proceed till the answer key dispute is decided, and the next hearing is on January 7, 2027. Read the full report on the [CLAT 2027 counselling hold](/admissions/clat-2027-counselling-on-hold-dec-21-hearing-jan-7/). The dates below are the original December 18 schedule and may change.
 
 **CLAT 2027 counselling registration is open now. Eligible candidates can register till 10 pm on December 28, 2026, and the first seat allotment list will come out at 10 am on January 7, 2027.**
 
